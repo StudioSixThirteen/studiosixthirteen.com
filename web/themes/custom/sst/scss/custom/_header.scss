@@ -1,0 +1,44 @@
+header.main {
+  background-color: $black;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 20;
+  .navbar-dark .navbar-brand {
+    img {
+      filter: none;
+    }
+
+  }
+  .navbar.navbar-expand-lg.navbar-dark.text-light, .navbar.navbar-expand-lg.navbar-.text-dark.bg- {
+    max-width: 1250px;
+    margin: 0 auto;
+    a {
+      color: $white;
+    }
+    .dropdown-menu {
+      background-color: $black;
+    }
+
+  }
+}
+
+header.front {
+  background-color: transparent;
+  .navbar.navbar-expand-lg.navbar-dark.text-light.nav-front, .navbar.navbar-expand-lg.navbar-.text-dark.bg- {
+    max-width: 1250px;
+    margin: 0 auto;
+    a {
+      color: $white;
+    }
+
+  }
+}
+.user-logged-in {
+  header.main {
+    top: 80px;
+  }
+  header.front {
+    top: 80px;
+  }
+}

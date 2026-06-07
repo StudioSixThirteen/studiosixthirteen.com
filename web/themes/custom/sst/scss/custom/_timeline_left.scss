@@ -1,0 +1,26 @@
+.timeline-left-title.container {
+  margin: 90px !important;
+  max-width: 750px;
+  margin: 0 auto;
+  .timeline-left-title-title {
+    text-align: right;
+    h2 {
+      font-size: 25px;
+      font-weight: 600;
+    }
+  }
+  .timeline-left-title-image.col-sm {
+    max-width: 110px;
+    margin: 0 39px;
+    text-align: center;
+    .field--name-field-timeline-icon img {
+      height: 100px;
+      width: 100px;
+    }
+  }
+ .timeline-left-title-blurb {
+  font-size: 18px;
+  font-style: italic;
+  color: #888484;
+ } 
+}

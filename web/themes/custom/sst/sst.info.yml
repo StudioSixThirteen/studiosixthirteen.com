@@ -1,0 +1,24 @@
+name: 'Studio Six Thirteen'
+type: theme
+description: 'Studio Six Thirteen subtheme based on Bootstrap 4 theme.'
+core: 8.x
+core_version_requirement: '^8 || ^9'
+'base theme': bootstrap4
+stylesheets-remove:
+  - '@bootstrap4/css/style.css'
+libraries:
+  - sst/global-styling
+  - sst/global-js
+regions:
+  header: Header
+  header_image: Header Image
+  nav_branding: 'Navigation branding region'
+  nav_main: 'Main navigation region'
+  nav_front: 'Front navigation region'
+  nav_additional: 'Additional navigation region (eg search form, social icons, etc)'
+  breadcrumb: Breadcrumbs
+  content: 'Main content'
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  footer: Footer
+  sub_footer: Sub-Footer

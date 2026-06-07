@@ -1,0 +1,63 @@
+.path-portfolio {
+  .row {
+    max-width: 1024px;
+     margin: 0 auto;
+  .view-portfolio {
+     margin: 30px 0;
+
+    .portfolio-tile {
+      width: 300px;
+      margin: 20px auto;
+      position: relative;
+      z-index: 0;
+      .portfolio-tile-image {
+        #overlay {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 300px;
+          height: 300px;
+          &:hover {
+            //background: rgba(201, 53, 15,.5);
+            background: rgba(0, 0,0,.7);
+            h3 a {
+              color: $white;
+            }
+          }
+       }
+      }
+      .portfolio-tile-title {
+        width: 80%;
+        h3 a {
+          color: transparent;
+          font-size: 1em;
+          font-weight: bold;
+          &:hover {
+            color: $white;
+          }
+        }
+        position: absolute;
+        top: 50%;
+        left: 60%;
+        transform: translate(-55%,-40%);
+        z-index: 20;
+        color: $white;
+
+      }
+    }
+  }
+  #block-logosblock .logos-block {
+    text-align: center;
+    span.logo-block-img {
+      margin: 20px;
+      img{
+      width: 20%;
+      height: 20%;
+      }
+    }
+  }
+  .view-header {
+    margin-left: 20px;
+  }
+}
+  }

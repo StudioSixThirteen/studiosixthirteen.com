@@ -1,0 +1,46 @@
+.path-frontpage {
+  .region.region-content {
+   padding: 0;
+  }
+  header.main {
+    z-index: 15;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: none;
+  }
+
+  header.front {
+    z-index: 15;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: block;
+  }
+
+  main {
+    position: relative;
+    bottom: 57px;
+  }
+  .row {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  footer {
+    position: relative;
+    bottom: 380px;
+    @media (max-width: $screen-sm-min) {
+      bottom: 285px;
+    }
+  }
+  .block-views-blockwhat-we-do-block-1 {
+    scroll-snap-type: y proximity;
+  }
+}
+
+.path-frontpage.user-logged-in {
+  main {
+    position: relative;
+    bottom: 1px;
+  }
+}

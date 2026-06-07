@@ -1,0 +1,72 @@
+.page-node-type-blog-post, .page-node-type-page, .page-node-type-services, .page-node-type-team-members {
+  main {
+    .row {
+        margin-left: 0;
+        margin-right: 0
+    }
+    .region.region-header-image {
+        max-width: 2400px;
+        margin: 0 auto;
+      }
+    @media (min-width: $screen-sm-min) {
+    .blog-header {
+        position: relative;
+        z-index: 0;
+        .blog-header-image {
+          #overlay {
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: rgba(0,0,0,.5);
+            width: 100%;
+            height: 100%;
+         }
+        }
+      .blog-title {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        z-index: 20;
+        color: $white;
+        .blog-tags {
+            margin-top: 30px;
+            a{
+            color: white;
+            text-decoration: none;
+            background-color: transparent;
+            border: thin solid;
+            padding: 6px;
+            margin: 4px;
+            }
+        }
+      }
+    }
+  }
+  @media (max-width: $screen-sm-min) {
+    .blog-header {
+      .blog-header-image {
+        display: none;
+      }
+      .blog-title {
+        color: $brick-orange;
+        margin: 10px;
+        .blog-tags {
+          text-align: center;
+          margin-top: 20px;
+          }
+          a {
+            background-color: transparent;
+            border: thin solid $black;
+            padding: 6px;
+            margin: 4px;
+            color: $black;
+          }
+          // a:after {
+          //   content: '  |  ';
+          // }
+        }
+    }
+  }
+  }
+}

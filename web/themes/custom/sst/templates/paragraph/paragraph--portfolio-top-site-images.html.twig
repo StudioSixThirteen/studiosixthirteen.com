@@ -1,0 +1,30 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+    set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+]
+%}
+{% block paragraph %}
+  <div class="portfolio-top-site-images content">
+    <div class="row">
+      <div class="portfolio-top-site-images-desk col-sm">
+        {{ content.field_desktop_site_comp }}
+      </div>
+      <div class="portfolio-top-site-images-mobile col-sm">
+        {{ content.field_mobile_site_comp }}
+      </div>
+      <div class="portfolio-top-site-images-brief col-sm">
+        {{ content.field_site_description_brief }}
+      </div>  
+    </div>
+  </div>
+{% endblock paragraph %}

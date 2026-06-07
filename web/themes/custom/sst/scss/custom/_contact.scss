@@ -1,0 +1,14 @@
+.path-contact {
+    main {
+      max-width: 1024px;
+      margin: 100px auto;
+      .block-simple-blockcontact-message {
+        text-align: center;
+      }
+      h2 {
+        margin: 0 0 60px 0;
+        color: $brick-orange;
+        font-size: 2.4rem;
+      }
+    }
+}

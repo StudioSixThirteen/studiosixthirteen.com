@@ -1,0 +1,59 @@
+.block-views-blockwho-we-are-team--block-1 {
+  min-height: 438px;
+  padding: 31px 1px 61px 0;
+  position: relative;
+  bottom: 182px;
+  @media (max-width: $screen-sm-min) {
+    bottom: 285px;
+  }
+  // background-color: #f2f2f2;
+  h2 {
+    text-align: center;
+    color: $brick-orange;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    margin-top: 20px;
+  }
+  .image-style-team-member-picture {
+    border-radius: 4em;
+    margin: 0 auto;
+    margin-bottom: 20px;
+  }
+  .views-field-title {
+    margin: 0 27px 18px 28px;
+    font-size: 28px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.17;
+    letter-spacing: -0.53px;
+    text-align: center;
+    a {
+      color: $dark-grey;
+    }
+  }
+  .views-field-body {
+    color: $med-grey;
+    font-size: 19px;
+    .field-content {
+      text-align: center;
+    }
+  }
+  .view-who-we-are-team- {
+    max-width: 1024px;
+    margin: 0 auto;
+    .view-header {
+      text-align: center;
+      p {
+        margin: 40px 0;
+        color: $med-grey;
+      }
+    }
+  }
+
+  .views-field-field-team-member-picture .field-content {
+    text-align: center;
+  }
+
+}

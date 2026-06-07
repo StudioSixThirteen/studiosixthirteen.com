@@ -1,0 +1,21 @@
+blockquote {
+    padding: 9px 0 10px 20px;
+    max-width: 880px;
+    margin: 0 auto;
+    border-left: 1px $light-orange solid;
+    border-bottom: 1px $light-orange solid;
+  .callout-b-quote {
+      text-align: left;
+      font-size: 26px;
+      font-weight: normal;
+      font-stretch: normal;
+      font-style: italic;
+      line-height: normal;
+      letter-spacing: normal;
+      color: $brick-orange;
+      margin: 27px 0 26px 0px;
+  }
+  .callout-b-quote .field--name-field-callout-quote:before, .callout-b-quote .field--name-field-callout-quote:after {
+    content: '"';
+  }
+}

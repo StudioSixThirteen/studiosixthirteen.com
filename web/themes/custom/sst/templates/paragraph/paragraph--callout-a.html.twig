@@ -1,0 +1,25 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+    set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+]
+%}
+{% block paragraph %}
+<blockquote class="blockquote clearfix">
+  <div class="callout-a-image">
+            {{ content.field_callout_image }}
+  </div>
+  <div class="callout-a-quote">
+    {{ content.field_callout_quote }}
+  </div>
+</blockquote>
+{% endblock paragraph %}

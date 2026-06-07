@@ -1,0 +1,12 @@
+.region.region-breadcrumb {
+    max-width: 1024px;
+    margin: 0 auto;
+    nav ol.breadcrumb {
+        background-color: $white;
+        font-style: italic;
+        a {
+          color: $brick-orange;
+        }
+
+    }
+}

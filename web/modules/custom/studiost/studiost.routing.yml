@@ -1,0 +1,6 @@
+studiost.contact:
+  path: '/sst/contact'
+  defaults:
+    _controller: '\Drupal\studiost\Controller\ContactController::showContactForm'
+  requirements:
+    _permission: 'access content'

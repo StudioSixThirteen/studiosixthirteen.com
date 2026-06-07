@@ -1,0 +1,52 @@
+.block-views-blockfront-page-blog-post-hightlight-block-1 {
+    max-width: 1024px;
+    margin: 0 auto;
+    position: relative;
+    bottom: 180px;
+    @media (max-width: $screen-sm-min) {
+      bottom: 285px;
+    }
+    h2 {
+      text-align: center;
+      color: $brick-orange;
+      font-size: 40px;
+      font-weight: bold;
+      margin-top: 20px;
+      margin-bottom: 30px;
+    }
+    .view-content .card-group .card {
+      margin: 10px auto;
+      border-top-left-radius: 1em;
+      border-top-right-radius: 1em;
+      max-width: 320px;
+      img {
+        border-top-left-radius: 1em;
+        border-top-right-radius: 1em;
+      }
+      .card-header {
+        border: none;
+        background-color: transparent;
+        margin: 0 36px 0 26px;
+        a {
+          font-size: 20px;
+          color: $dark-grey;
+        }
+      }
+      .card-body {
+        font-size: 16px;
+        margin: 0 36px 27px 26px;
+        color: $slate-grey;
+      }
+    }
+    .card-group > .card + .card {
+        border-left: 1px solid rgba(0,0,0,0.125);
+    }
+    .view-header {
+      margin-top:40px;
+      .latest-posts-sub-heading {
+        margin: 40px 0;
+        color: #7C7C7C;
+        text-align: center;
+      }
+    }
+}

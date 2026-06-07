@@ -1,0 +1,14 @@
+.page-node-type-services {
+   .hosting-btn {
+     text-align: center;
+   }
+  .card {
+    min-height: 450px;
+    .hosting-btn {
+      position: absolute;
+      bottom: 0px;
+      left: 50%;
+      transform: translate(-50%,-50%);
+    }
+  }
+}

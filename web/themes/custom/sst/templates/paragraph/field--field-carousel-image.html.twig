@@ -1,0 +1,11 @@
+
+{% for item in items %}
+   {% if loop.first %}
+    <div class="carousel-item active">
+  {% else %}
+     <div class="carousel-item">
+  {% endif %}
+
+  {{ item.content }}
+  </div>
+{% endfor %}

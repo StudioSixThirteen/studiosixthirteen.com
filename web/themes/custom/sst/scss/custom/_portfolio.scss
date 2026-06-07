@@ -1,0 +1,87 @@
+.page-node-type-portfolio {
+    main {
+      .row {
+          margin-left: 0;
+          margin-right: 0
+      }
+      .region.region-header-image {
+        max-width: 2400px;
+        margin: 0 auto;
+      }
+      @media (min-width: $screen-sm-min) {
+      .portfolio-header {
+          position: relative;
+          z-index: 0;
+          .portfolio-header-image {
+            #overlay {
+              position: absolute;
+              left: 0;
+              top: 0;
+              // background: rgba(0,0,0,.7);
+              width: 100%;
+              height: 100%;
+           }
+          }
+        .portfolio-title {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%,-50%);
+          z-index: 20;
+          color: $white;
+          .portfolio-tags {
+              margin-top: 30px;
+              a{
+              color: white;
+              text-decoration: none;
+              background-color: transparent;
+              border: thin solid;
+              padding: 6px;
+              margin: 4px;
+              }
+          }
+        }
+      }
+    }
+    @media (max-width: $screen-sm-min) {
+      .portfolio-header {
+        .portfolio-header-image {
+          display: none;
+        }
+        .portfolio-title {
+          color: $brick-orange;
+          margin: 10px;
+          .portfolio-tags {
+            text-align: center;
+            margin-top: 20px;
+            }
+            a {
+              background-color: transparent;
+              border: thin solid $black;
+              padding: 6px;
+              margin: 4px;
+              color: $black;
+            }
+            // a:after {
+            //   content: '  |  ';
+            // }
+          }
+      }
+    }
+    }
+    .field--name-field-project-summary {
+      text-align: center;
+      margin: 30px auto 60px;
+      max-width: 800px;
+    }
+
+  }
+
+  .view-id-portfolio {
+    max-width: 1235px;
+    margin: 0 auto;
+  .views-field-field-tile-image {
+    border: 1px solid;
+    margin: 5px;
+  }
+}

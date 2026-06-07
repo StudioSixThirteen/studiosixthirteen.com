@@ -1,0 +1,30 @@
+.block-simple-blocklet-get-started {
+  box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.6);
+  background-image: url('../images/lets-get-started.jpg');
+  min-height: 200px;
+  position: relative;
+  bottom: 183px;
+  @media (max-width: $screen-sm-min) {
+    bottom: 285px;
+  }
+  .let-get-started-button-container {
+    max-width: 521px;
+    margin: 0 auto;
+    padding-top: 55px;
+    text-align: center;
+    a {
+      font-size: 47px;
+        &:hover {
+          color: $brick-orange;
+          border-color: $brick-orange;
+      }
+    }
+    @media (max-width: $screen-sm-min) {
+      max-width: 321px;
+      padding-top: 70px;
+      a {
+        font-size: 27px;
+      }
+    }
+  } 
+}

@@ -1,0 +1,18 @@
+.region.region-content .block-simple-blockfront-page-callout {
+    position: relative;
+    bottom: 100px;
+    width: 60%;
+    margin: 0 auto;
+    border: 1px solid $light-grey;
+    padding: 35px;
+    background-color: $white;
+    z-index: 5;
+    h2 {
+        color: $brick-orange;
+        text-align: center;
+    }
+    p {
+        text-align: center;
+        color: $med-grey;
+    }
+}
